@@ -9,6 +9,8 @@ At Rambling Penguin, we believe in crafting high-quality, developer-friendly too
 ## Featured Projects
 
 ### 🧊 [Ice Floe](https://github.com/ramblingpenguin/ice-floe)
+**Available on Maven Central**
+
 Our flagship project, **Ice Floe**, is a lightweight, composable, and provably type-safe execution pipeline library for Java 21. It allows you to build complex processing flows (linear, conditional, parallel) with a clean, functional API.
 
 *   **Compositional & Type-Safe**: Build pipelines with compile-time guarantees.
@@ -16,6 +18,8 @@ Our flagship project, **Ice Floe**, is a lightweight, composable, and provably t
 *   **Modern**: Built for Java 21, leveraging Virtual Threads, Records, and modern functional patterns.
 
 ### 🧪 [Rockhopper](https://github.com/ramblingpenguin/rockhopper)
+**Available on Maven Central**
+
 A powerful, annotation-driven testing framework for Java applications that use AWS. Rockhopper uses JUnit 5 extensions to manage LocalStack containers and provision resources, allowing you to write clean, declarative infrastructure tests.
 
 ---
